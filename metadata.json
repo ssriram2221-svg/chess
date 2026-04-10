@@ -1,0 +1,5 @@
+{
+  "name": "Grandmaster Chess",
+  "description": "A modern, high-performance chess application with AI opponent, real-time timers, and move analysis.",
+  "requestFramePermissions": []
+}
